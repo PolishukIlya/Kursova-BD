@@ -1,0 +1,2 @@
+C:\Users\1LYX\Desktop\Project\KursovaBD\KursovaBD\CarDealer\obj\Debug\CarDealer.csproj.AssemblyReference.cache
+C:\Users\1LYX\Desktop\Project\KursovaBD\KursovaBD\CarDealer\obj\Debug\CarDealer.csproj.CoreCompileInputs.cache

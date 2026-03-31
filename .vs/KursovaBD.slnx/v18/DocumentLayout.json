@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\cardealer\\menus\\adminmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\menus\\adminmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\cardealer\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\cardealer\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|c:\\users\\1lyx\\desktop\\project\\kursovabd\\kursovabd\\cardealer\\services\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\services\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\cardealer\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|c:\\users\\1lyx\\desktop\\project\\kursovabd\\kursovabd\\cardealer\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|c:\\users\\1lyx\\desktop\\project\\kursovabd\\kursovabd\\cardealer\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|c:\\users\\1lyx\\desktop\\project\\kursovabd\\kursovabd\\cardealer\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|c:\\users\\1lyx\\desktop\\project\\kursovabd\\kursovabd\\cardealer\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\cardealer\\menus\\authmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\menus\\authmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|c:\\users\\1lyx\\desktop\\project\\kursovabd\\kursovabd\\cardealer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\cardealer\\menus\\clientmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{782B91F0-BACC-478E-A238-97D8C3C3C284}|CarDealer\\CarDealerApp.csproj|solutionrelative:cardealer\\menus\\clientmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\User.cs",
+              "RelativeToolTip": "CarDealer\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:50:56.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\Sale.cs",
+              "RelativeToolTip": "CarDealer\\Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:50:56.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\DbConnection.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Services\\DbConnection.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\DbConnection.cs",
+              "RelativeToolTip": "CarDealer\\Services\\DbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:50:22.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalesService.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\SalesService.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Services\\SalesService.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\SalesService.cs",
+              "RelativeToolTip": "CarDealer\\Services\\SalesService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAYwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T20:04:16.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Services\\CarService.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\CarService.cs",
+              "RelativeToolTip": "CarDealer\\Services\\CarService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:56:57.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminMenu.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Menus\\AdminMenu.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Menus\\AdminMenu.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Menus\\AdminMenu.cs",
+              "RelativeToolTip": "CarDealer\\Menus\\AdminMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:58:36.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\Client.cs",
+              "RelativeToolTip": "CarDealer\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:50:54.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Models\\Car.cs",
+              "RelativeToolTip": "CarDealer\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:50:53.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientMenu.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Menus\\ClientMenu.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Menus\\ClientMenu.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Menus\\ClientMenu.cs",
+              "RelativeToolTip": "CarDealer\\Menus\\ClientMenu.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:58:58.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthMenu.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Menus\\AuthMenu.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Menus\\AuthMenu.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Menus\\AuthMenu.cs",
+              "RelativeToolTip": "CarDealer\\Menus\\AuthMenu.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:37:24.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Services\\AuthService.cs",
+              "RelativeToolTip": "CarDealer\\Services\\AuthService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:35:33.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Program.cs",
+              "RelativeDocumentMoniker": "CarDealer\\Program.cs",
+              "ToolTip": "C:\\Users\\1LYX\\Desktop\\Project\\KursovaBD\\KursovaBD\\CarDealer\\Program.cs",
+              "RelativeToolTip": "CarDealer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:27:10.428Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
